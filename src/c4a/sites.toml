@@ -1,0 +1,20 @@
+[hn]
+host = "news.ycombinator.com"
+login_url = "https://news.ycombinator.com/login"
+user_sel = "input[name=acct]"
+pass_sel = "input[name=pw]"
+submit_sel = "input[type=submit]"
+ok = ">logout<"
+env = ["HN_USER", "HN_PASS"]
+drop = ".pagetop, .yclinks"
+
+[economist]
+host = "economist.com"
+login_url = "https://myaccount.economist.com/s/login/"
+user_sel = "input[name=username]"
+pass_sel = "input[name=password]"
+submit_sel = 'button:has-text("Log in")'
+ok_cookie = "sid_Client"
+env = ["ECONOMIST_USER", "ECONOMIST_PASS"]
+# ponytail: guess, confirm on a real article
+paywall = "Subscribe to read"

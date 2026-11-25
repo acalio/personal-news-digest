@@ -1,6 +1,6 @@
 # Findings: Crawl4AI auth spike
 
-Crawl4AI 0.9.6, Python 3.12, WSL2. Code: `c4a.py`, test: `test_c4a.py`. Sessions: `~/.c4a/<site>_state.json` (mode 600).
+Crawl4AI 0.9.6, Python 3.12, WSL2. Code: `src/c4a/`, tests: `tests/`. Sessions: `~/.c4a/<site>_state.json` (mode 600).
 
 ## Results
 
@@ -14,7 +14,7 @@ Crawl4AI 0.9.6, Python 3.12, WSL2. Code: `c4a.py`, test: `test_c4a.py`. Sessions
 
 ## Why (c) works
 The human solves DataDome once; the resulting `datadome` and `__cf_bm` cookies land in `storage_state`. Headless Crawl4AI with that state passes. Expect it to expire (cookie lifetime, IP or fingerprint change): rerun
-`python c4a.py login economist --manual <article-url>`.
+`uv run c4a login economist --manual --warm <article-url>`.
 
 ## Gotchas
 - Crawl4AI 0.9.6 ignores `AsyncWebCrawler(hooks=...)` (docs are wrong). Use `crawler.crawler_strategy.set_hook(...)`.
