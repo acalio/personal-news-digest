@@ -23,7 +23,7 @@
 
 - [x] 5.1 Add README with install (`uv sync`, `uv run playwright install chromium`), `.env` setup, usage, `sites.toml` override, and update `FINDINGS.md` command examples to `uv run c4a ...`; verify the documented commands run as written
 - [x] 5.2 Integration check: `uv run c4a login hn` then `uv run c4a fetch https://news.ycombinator.com/` returns `[ok]` and markdown, matching the spike's behavior
-- [ ] 5.3 Commit the refactor as the second commit; verify `git log --oneline` shows two commits and `.env` is not tracked
+- [x] 5.3 Commit the refactor as the second commit; verify `git log --oneline` shows two commits and `.env` is not tracked
 
 ## Workflow follow-up
 
