@@ -3,7 +3,7 @@ name = "c4a"
 version = "0.1.0"
 description = "Authenticated URL -> markdown via Crawl4AI"
 requires-python = ">=3.12,<3.14"
-dependencies = ["crawl4ai==0.9.6", "typer", "python-dotenv"]
+dependencies = ["crawl4ai==0.9.6", "typer", "python-dotenv", "openai"]
 
 [project.scripts]
 c4a = "c4a.cli:app"

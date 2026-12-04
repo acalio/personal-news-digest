@@ -1,0 +1,21 @@
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/AGENTS.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/FINDINGS.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/README.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/art.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/openspec/changes/digest-pipeline/design.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/openspec/changes/digest-pipeline/proposal.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/openspec/changes/digest-pipeline/specs/cli-interface/spec.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/openspec/changes/digest-pipeline/specs/digest-delivery/spec.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/openspec/changes/digest-pipeline/specs/digest-intake/spec.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/openspec/changes/digest-pipeline/specs/digest-run/spec.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/openspec/changes/digest-pipeline/specs/gmail-fetch/spec.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/openspec/changes/digest-pipeline/specs/relevance-triage/spec.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/openspec/changes/digest-pipeline/tasks.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/openspec/specs/authenticated-page-extraction/spec.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/openspec/specs/cli-interface/spec.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/openspec/specs/gmail-fetch/spec.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/openspec/specs/site-configuration/spec.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/openspec/specs/site-login-session/spec.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/research_notes/Autenticazione gog pass e GPG/gog_oauth.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/research_notes/Autenticazione gog pass e GPG/gpg_shell.md
+/mnt/c/Users/acalio/git/Prysmian/MarketIntelligence/personal_news_digest/research_notes/Autenticazione gog pass e GPG/pass.md

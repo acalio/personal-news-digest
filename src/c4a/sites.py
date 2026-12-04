@@ -1,6 +1,6 @@
 """Site definitions from sites.toml (shipped default, per-site override in ~/.c4a/sites.toml)."""
 import tomllib
-from dataclasses import dataclass, fields
+from dataclasses import MISSING, dataclass, fields
 from importlib.resources import files
 from pathlib import Path
 from urllib.parse import urlparse
@@ -17,17 +17,17 @@ class Site:
     name: str
     host: str
     login_url: str
-    user_sel: str
-    pass_sel: str
-    submit_sel: str
     env: tuple
+    user_sel: str = ""  # empty selectors -> LLM agent login
+    pass_sel: str = ""
+    submit_sel: str = ""
     ok: str = ""
     ok_cookie: str = ""
     paywall: str = ""
     drop: str = ""
 
 
-_REQUIRED = [f.name for f in fields(Site) if f.name not in ("ok", "ok_cookie", "paywall", "drop")]
+_REQUIRED = [f.name for f in fields(Site) if f.default is MISSING]
 
 
 def _parse(text, origin):

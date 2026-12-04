@@ -219,6 +219,7 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "crawl4ai" },
+    { name = "openai" },
     { name = "python-dotenv" },
     { name = "typer" },
 ]
@@ -231,6 +232,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "crawl4ai", specifier = "==0.9.6" },
+    { name = "openai" },
     { name = "python-dotenv" },
     { name = "typer" },
 ]

@@ -1,0 +1,22 @@
+[hn]
+type = "web"
+url = "https://news.ycombinator.com/news"
+link_pattern = "^https?://(?!news\\.ycombinator\\.com)"
+max_items = 20
+
+[economist]
+type = "web"
+url = "https://www.economist.com/weeklyedition"
+link_pattern = "^https://www\\.economist\\.com/.+/\\d{4}/\\d{2}/\\d{2}/"
+max_items = 20
+
+[inbox]
+type = "gmail"
+query = "is:unread in:inbox"
+max_items = 10
+
+[classify]
+model = "typesafe/jev-1.14"
+concurrency = 8
+max_chars = 3500
+

@@ -1,0 +1,350 @@
+{
+  "openspec/changes/archive/2026-11-25-agent-login/.openspec.yaml": {
+    "mtime": 1795603829.2347343,
+    "seen": 1796032009.625092,
+    "ast_hash": "a986d762d4b8033e819b2ae8fa5393ff",
+    "semantic_hash": "a986d762d4b8033e819b2ae8fa5393ff"
+  },
+  "openspec/changes/archive/2026-11-25-crawl4ai-auth-spike/.openspec.yaml": {
+    "mtime": 1795537978.1133554,
+    "seen": 1796032009.6251037,
+    "ast_hash": "971ff8ab7957ea0fbaed078220732475",
+    "semantic_hash": "971ff8ab7957ea0fbaed078220732475"
+  },
+  "openspec/changes/archive/2026-11-25-productionize-c4a-cli/.openspec.yaml": {
+    "mtime": 1795597776.2862804,
+    "seen": 1796032009.6251082,
+    "ast_hash": "a986d762d4b8033e819b2ae8fa5393ff",
+    "semantic_hash": "a986d762d4b8033e819b2ae8fa5393ff"
+  },
+  "openspec/changes/archive/2026-11-27-gmail-fetch/.openspec.yaml": {
+    "mtime": 1795770813.3492556,
+    "seen": 1796032009.6251106,
+    "ast_hash": "b39aac0fe25d150d0b35d6444787ec84",
+    "semantic_hash": "b39aac0fe25d150d0b35d6444787ec84"
+  },
+  "openspec/changes/digest-pipeline/.openspec.yaml": {
+    "mtime": 1795789870.3602874,
+    "seen": 1796032009.6251128,
+    "ast_hash": "b39aac0fe25d150d0b35d6444787ec84",
+    "semantic_hash": "b39aac0fe25d150d0b35d6444787ec84"
+  },
+  "openspec/config.yaml": {
+    "mtime": 1795537055.3100307,
+    "seen": 1796032009.6251147,
+    "ast_hash": "500a0a16229f8fd0848dc7cff85d21e9",
+    "semantic_hash": "500a0a16229f8fd0848dc7cff85d21e9"
+  },
+  "pyproject.toml": {
+    "mtime": 1795606897.798308,
+    "seen": 1796032009.6251166,
+    "ast_hash": "2843ad87b496389be9980e2c95023f66",
+    "semantic_hash": "2843ad87b496389be9980e2c95023f66"
+  },
+  "src/c4a/__init__.py": {
+    "mtime": 1795599359.9260223,
+    "seen": 1796032009.6251185,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "src/c4a/agent.py": {
+    "mtime": 1795607156.1337178,
+    "seen": 1796032009.6251202,
+    "ast_hash": "80a8bac5300c0b51cd38a14dd4a8cf60",
+    "semantic_hash": "80a8bac5300c0b51cd38a14dd4a8cf60"
+  },
+  "src/c4a/cli.py": {
+    "mtime": 1795775818.8952143,
+    "seen": 1796032009.625122,
+    "ast_hash": "6200f9070d13fe97ecb81a0326ec63b6",
+    "semantic_hash": "6200f9070d13fe97ecb81a0326ec63b6"
+  },
+  "src/c4a/core.py": {
+    "mtime": 1795606897.7095335,
+    "seen": 1796032009.6251237,
+    "ast_hash": "5c84e41709b9a80c4a03ca675b8d4514",
+    "semantic_hash": "5c84e41709b9a80c4a03ca675b8d4514"
+  },
+  "src/c4a/gmail.py": {
+    "mtime": 1795775807.6620164,
+    "seen": 1796032009.625126,
+    "ast_hash": "d098282a237c60513f3b2a8b5989c359",
+    "semantic_hash": "d098282a237c60513f3b2a8b5989c359"
+  },
+  "src/c4a/sites.py": {
+    "mtime": 1795606897.7286756,
+    "seen": 1796032009.6251278,
+    "ast_hash": "bb351071e98807bf0b94db409fc8bcd3",
+    "semantic_hash": "bb351071e98807bf0b94db409fc8bcd3"
+  },
+  "tests/test_agent.py": {
+    "mtime": 1795606909.1824474,
+    "seen": 1796032009.6251295,
+    "ast_hash": "15b26af53635474c63c499524995fba9",
+    "semantic_hash": "15b26af53635474c63c499524995fba9"
+  },
+  "tests/test_classify.py": {
+    "mtime": 1795599807.0422225,
+    "seen": 1796032009.6251316,
+    "ast_hash": "1318eb6fe8a9710feeb30ecf7d5e098b",
+    "semantic_hash": "1318eb6fe8a9710feeb30ecf7d5e098b"
+  },
+  "tests/test_cli.py": {
+    "mtime": 1795599967.6688273,
+    "seen": 1796032009.6251333,
+    "ast_hash": "d788a1026e4103dd9a3a444590c708dc",
+    "semantic_hash": "d788a1026e4103dd9a3a444590c708dc"
+  },
+  "tests/test_gmail.py": {
+    "mtime": 1795775831.5000541,
+    "seen": 1796032009.6251352,
+    "ast_hash": "cbfee557a2bc69d25b72da0704b7511f",
+    "semantic_hash": "cbfee557a2bc69d25b72da0704b7511f"
+  },
+  "tests/test_sites.py": {
+    "mtime": 1795599741.0191438,
+    "seen": 1796032009.6251366,
+    "ast_hash": "2c2bd041a9917afeb83cf65242798c0c",
+    "semantic_hash": "2c2bd041a9917afeb83cf65242798c0c"
+  },
+  "AGENTS.md": {
+    "mtime": 1795775964.7478783,
+    "seen": 1796032009.6251388,
+    "ast_hash": "76500ca9c7175955dfe1d9ef4260b936",
+    "semantic_hash": "76500ca9c7175955dfe1d9ef4260b936"
+  },
+  "FINDINGS.md": {
+    "mtime": 1795790461.000542,
+    "seen": 1796032009.6251402,
+    "ast_hash": "746d9235ee91e7b6bdb109d76143a38a",
+    "semantic_hash": "746d9235ee91e7b6bdb109d76143a38a"
+  },
+  "README.md": {
+    "mtime": 1795600060.276716,
+    "seen": 1796032009.625142,
+    "ast_hash": "790819c81a4ddfee5288a0993976a6e8",
+    "semantic_hash": "790819c81a4ddfee5288a0993976a6e8"
+  },
+  "art.md": {
+    "mtime": 1795601137.6986904,
+    "seen": 1796032009.625144,
+    "ast_hash": "700aa9999ec56b122a379ce43c6e78da",
+    "semantic_hash": "700aa9999ec56b122a379ce43c6e78da"
+  },
+  "openspec/changes/archive/2026-11-25-agent-login/design.md": {
+    "mtime": 1795603862.4300954,
+    "seen": 1796032009.6251462,
+    "ast_hash": "45adb049c6aab1ce97b58045a0beb1c6",
+    "semantic_hash": "45adb049c6aab1ce97b58045a0beb1c6"
+  },
+  "openspec/changes/archive/2026-11-25-agent-login/proposal.md": {
+    "mtime": 1795603862.3796687,
+    "seen": 1796032009.6251478,
+    "ast_hash": "2d99b6b3131adaea4432b0889ba80bff",
+    "semantic_hash": "2d99b6b3131adaea4432b0889ba80bff"
+  },
+  "openspec/changes/archive/2026-11-25-agent-login/specs/cli-interface/spec.md": {
+    "mtime": 1795603862.4166932,
+    "seen": 1796032009.6251497,
+    "ast_hash": "ea212fc05cd37cb0cd37a15710972433",
+    "semantic_hash": "ea212fc05cd37cb0cd37a15710972433"
+  },
+  "openspec/changes/archive/2026-11-25-agent-login/specs/site-login-session/spec.md": {
+    "mtime": 1795603862.3970253,
+    "seen": 1796032009.6251514,
+    "ast_hash": "b2019db70b537ddde1d562982bb36556",
+    "semantic_hash": "b2019db70b537ddde1d562982bb36556"
+  },
+  "openspec/changes/archive/2026-11-25-agent-login/tasks.md": {
+    "mtime": 1795607279.795069,
+    "seen": 1796032009.6251533,
+    "ast_hash": "ea3cff3ae33a2495a2186f0f3d944d5e",
+    "semantic_hash": "ea3cff3ae33a2495a2186f0f3d944d5e"
+  },
+  "openspec/changes/archive/2026-11-25-crawl4ai-auth-spike/design.md": {
+    "mtime": 1795538028.2439253,
+    "seen": 1796032009.625155,
+    "ast_hash": "74a55703b85f56704857483408d3fe95",
+    "semantic_hash": "74a55703b85f56704857483408d3fe95"
+  },
+  "openspec/changes/archive/2026-11-25-crawl4ai-auth-spike/proposal.md": {
+    "mtime": 1795537994.5985901,
+    "seen": 1796032009.6251566,
+    "ast_hash": "68d26985189b1efda035203b80176c22",
+    "semantic_hash": "68d26985189b1efda035203b80176c22"
+  },
+  "openspec/changes/archive/2026-11-25-crawl4ai-auth-spike/specs/authenticated-page-extraction/spec.md": {
+    "mtime": 1795538018.254954,
+    "seen": 1796032009.6251583,
+    "ast_hash": "3a09a708e1e3ad70717c511a981804bd",
+    "semantic_hash": "3a09a708e1e3ad70717c511a981804bd"
+  },
+  "openspec/changes/archive/2026-11-25-crawl4ai-auth-spike/specs/site-login-session/spec.md": {
+    "mtime": 1795538009.810649,
+    "seen": 1796032009.6251605,
+    "ast_hash": "e5e3129f7ecd918ab81c292819a79390",
+    "semantic_hash": "e5e3129f7ecd918ab81c292819a79390"
+  },
+  "openspec/changes/archive/2026-11-25-crawl4ai-auth-spike/tasks.md": {
+    "mtime": 1795541610.167309,
+    "seen": 1796032009.6251621,
+    "ast_hash": "7112901a23310803e964025e7b9f0142",
+    "semantic_hash": "7112901a23310803e964025e7b9f0142"
+  },
+  "openspec/changes/archive/2026-11-25-productionize-c4a-cli/design.md": {
+    "mtime": 1795598605.3144724,
+    "seen": 1796032009.625164,
+    "ast_hash": "daeee50e355cfdfdb6f9f8accd8eba1d",
+    "semantic_hash": "daeee50e355cfdfdb6f9f8accd8eba1d"
+  },
+  "openspec/changes/archive/2026-11-25-productionize-c4a-cli/proposal.md": {
+    "mtime": 1795597805.478553,
+    "seen": 1796032009.625166,
+    "ast_hash": "14cbb7344bb32b2d7b3245ed463458f5",
+    "semantic_hash": "14cbb7344bb32b2d7b3245ed463458f5"
+  },
+  "openspec/changes/archive/2026-11-25-productionize-c4a-cli/specs/cli-interface/spec.md": {
+    "mtime": 1795598580.0972157,
+    "seen": 1796032009.6251678,
+    "ast_hash": "a41b5cd53cb1fb1241b53e6e25225077",
+    "semantic_hash": "a41b5cd53cb1fb1241b53e6e25225077"
+  },
+  "openspec/changes/archive/2026-11-25-productionize-c4a-cli/specs/site-configuration/spec.md": {
+    "mtime": 1795598580.108216,
+    "seen": 1796032009.6251698,
+    "ast_hash": "6c168d6c982a7481aff052a9b635745d",
+    "semantic_hash": "6c168d6c982a7481aff052a9b635745d"
+  },
+  "openspec/changes/archive/2026-11-25-productionize-c4a-cli/tasks.md": {
+    "mtime": 1795600136.8798745,
+    "seen": 1796032009.6251712,
+    "ast_hash": "753642475cf10b6ea7a68d0714a966a9",
+    "semantic_hash": "753642475cf10b6ea7a68d0714a966a9"
+  },
+  "openspec/changes/archive/2026-11-27-gmail-fetch/design.md": {
+    "mtime": 1795775521.752702,
+    "seen": 1796032009.625173,
+    "ast_hash": "03d5830d11efec873607a17350f9a6c0",
+    "semantic_hash": "03d5830d11efec873607a17350f9a6c0"
+  },
+  "openspec/changes/archive/2026-11-27-gmail-fetch/proposal.md": {
+    "mtime": 1795775530.9349177,
+    "seen": 1796032009.6251755,
+    "ast_hash": "0e575c625b2a1b1da3851519816d9311",
+    "semantic_hash": "0e575c625b2a1b1da3851519816d9311"
+  },
+  "openspec/changes/archive/2026-11-27-gmail-fetch/specs/gmail-fetch/spec.md": {
+    "mtime": 1795775530.811485,
+    "seen": 1796032009.6251774,
+    "ast_hash": "8de491caf45941e58710848b9053ec66",
+    "semantic_hash": "8de491caf45941e58710848b9053ec66"
+  },
+  "openspec/changes/archive/2026-11-27-gmail-fetch/tasks.md": {
+    "mtime": 1795775972.4283001,
+    "seen": 1796032009.625179,
+    "ast_hash": "224be0167e493b8480d0fc32824b16f5",
+    "semantic_hash": "224be0167e493b8480d0fc32824b16f5"
+  },
+  "openspec/changes/digest-pipeline/design.md": {
+    "mtime": 1795790125.4404056,
+    "seen": 1796032009.625181,
+    "ast_hash": "14f605c14411b5e3acacc49681be181d",
+    "semantic_hash": "14f605c14411b5e3acacc49681be181d"
+  },
+  "openspec/changes/digest-pipeline/proposal.md": {
+    "mtime": 1795789912.1156552,
+    "seen": 1796032009.6251829,
+    "ast_hash": "1533b11034aa6e2237b9b2cfd3154dae",
+    "semantic_hash": "1533b11034aa6e2237b9b2cfd3154dae"
+  },
+  "openspec/changes/digest-pipeline/specs/cli-interface/spec.md": {
+    "mtime": 1795790047.7862184,
+    "seen": 1796032009.6251855,
+    "ast_hash": "937cb362c26b221a1c6113ade772f4a2",
+    "semantic_hash": "937cb362c26b221a1c6113ade772f4a2"
+  },
+  "openspec/changes/digest-pipeline/specs/digest-delivery/spec.md": {
+    "mtime": 1795789992.320279,
+    "seen": 1796032009.6251874,
+    "ast_hash": "7cc2b96b73b1b16db2184f851ea6afb1",
+    "semantic_hash": "7cc2b96b73b1b16db2184f851ea6afb1"
+  },
+  "openspec/changes/digest-pipeline/specs/digest-intake/spec.md": {
+    "mtime": 1795789959.642348,
+    "seen": 1796032009.625189,
+    "ast_hash": "20a3a296e63d3b0c9991002ae4ea8d69",
+    "semantic_hash": "20a3a296e63d3b0c9991002ae4ea8d69"
+  },
+  "openspec/changes/digest-pipeline/specs/digest-run/spec.md": {
+    "mtime": 1795790007.438729,
+    "seen": 1796032009.625191,
+    "ast_hash": "9df062ab0fa5296af3f6093593d29732",
+    "semantic_hash": "9df062ab0fa5296af3f6093593d29732"
+  },
+  "openspec/changes/digest-pipeline/specs/gmail-fetch/spec.md": {
+    "mtime": 1795790028.4803522,
+    "seen": 1796032009.6251926,
+    "ast_hash": "449f9566904cc5a11cf3f7e9ed7a833b",
+    "semantic_hash": "449f9566904cc5a11cf3f7e9ed7a833b"
+  },
+  "openspec/changes/digest-pipeline/specs/relevance-triage/spec.md": {
+    "mtime": 1795789979.3630114,
+    "seen": 1796032009.6251945,
+    "ast_hash": "9d54ada2971f36c8beae6edbcf457a67",
+    "semantic_hash": "9d54ada2971f36c8beae6edbcf457a67"
+  },
+  "openspec/changes/digest-pipeline/tasks.md": {
+    "mtime": 1795790169.175759,
+    "seen": 1796032009.6251962,
+    "ast_hash": "2e743db079f6c9d220fac71c021a2113",
+    "semantic_hash": "2e743db079f6c9d220fac71c021a2113"
+  },
+  "openspec/specs/authenticated-page-extraction/spec.md": {
+    "mtime": 1795595459.497901,
+    "seen": 1796032009.6251981,
+    "ast_hash": "0c908fb3ab84676e3186d389020ce4e5",
+    "semantic_hash": "0c908fb3ab84676e3186d389020ce4e5"
+  },
+  "openspec/specs/cli-interface/spec.md": {
+    "mtime": 1795613959.8918345,
+    "seen": 1796032009.6251996,
+    "ast_hash": "2e234f4871a73621c3a457755b271e16",
+    "semantic_hash": "2e234f4871a73621c3a457755b271e16"
+  },
+  "openspec/specs/gmail-fetch/spec.md": {
+    "mtime": 1795777738.555138,
+    "seen": 1796032009.6252015,
+    "ast_hash": "b2addbe71ed615bd1e26ddfbef82078e",
+    "semantic_hash": "b2addbe71ed615bd1e26ddfbef82078e"
+  },
+  "openspec/specs/site-configuration/spec.md": {
+    "mtime": 1795601329.5104115,
+    "seen": 1796032009.6252031,
+    "ast_hash": "57aa496c5cb530f10c8f4e82881ae8cd",
+    "semantic_hash": "57aa496c5cb530f10c8f4e82881ae8cd"
+  },
+  "openspec/specs/site-login-session/spec.md": {
+    "mtime": 1795613959.9951613,
+    "seen": 1796032009.625205,
+    "ast_hash": "2ba07e3af7e36ca55f57252b84e9edfc",
+    "semantic_hash": "2ba07e3af7e36ca55f57252b84e9edfc"
+  },
+  "research_notes/Autenticazione gog pass e GPG/gog_oauth.md": {
+    "mtime": 1795786628.7485387,
+    "seen": 1796032009.6252067,
+    "ast_hash": "ed48792f90183fb79fc14894eac24f81",
+    "semantic_hash": "ed48792f90183fb79fc14894eac24f81"
+  },
+  "research_notes/Autenticazione gog pass e GPG/gpg_shell.md": {
+    "mtime": 1795786473.7185447,
+    "seen": 1796032009.6252086,
+    "ast_hash": "bd03c70dd4a8e3afd7b9de817785c1a1",
+    "semantic_hash": "bd03c70dd4a8e3afd7b9de817785c1a1"
+  },
+  "research_notes/Autenticazione gog pass e GPG/pass.md": {
+    "mtime": 1795786436.4733334,
+    "seen": 1796032009.6252103,
+    "ast_hash": "ad13a861a1b6a76a5b1a9d36ff559263",
+    "semantic_hash": "ad13a861a1b6a76a5b1a9d36ff559263"
+  }
+}
